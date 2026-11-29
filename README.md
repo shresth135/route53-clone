@@ -1,6 +1,8 @@
 # AWS Route 53 Clone
 
-A fully functional web application which gives you all the AWS Route 53's core functionalities and user interface.
+A web app that reproduces the core Amazon Route 53 workflow and dashboard look: hosted zones and DNS records with live search.
+
+**Live demo:** https://route53-clone-beryl.vercel.app · **Case study:** https://shresth135.github.io/work/route53.html
 
 ## Tech Stack:
 
@@ -25,7 +27,7 @@ Database:
 
 ## Features:
 
-* Mock Authentication: Secure login flow with session persistence with localStorage. Restricts access to dashboard routes to unauthenticated systems.
+* Mock authentication: a demo login (any credentials are accepted) that keeps the session in localStorage and redirects unauthenticated visitors to the login page. It is a UI flow only, not real security.
 * Hosted Zones Management: Adding, finding, viewing, and removing domains as Zones.
 * DNS Records Management: Enter into specific zones and create, view, search and delete DNS records (A, AAAA, CNAME, TXT, MX, NS, PTR, SRV, CAA).
 * Real time Search and filtering on Hosted Zones and DNS Records.

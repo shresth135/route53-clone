@@ -10,3 +10,6 @@ venv/
 
 # Local SQLite database (created on start-up)
 *.db
+
+# Editor
+.vscode/
